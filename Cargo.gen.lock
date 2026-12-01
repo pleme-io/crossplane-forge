@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "4c3debc39213e632d371cb40c24520f82260ca0aebdbdf2a9281bb853e046081",
+  "cargo_lock_sha256": "db52bb0df72500f03bca12a9d0eab90a3d5c6c8ffc45b8d02bdd53e7063ded33",
   "manifest_sha256": {
-    "Cargo.toml": "89beb5212a842862aaabb521c2415c554b7c9eb8c15185aea77b85c069b6b6cd"
+    "Cargo.toml": "9a1e50d595ec2001ff6c9d347a8b74e2a61f0fd18908f5e571e916993c0a12bb"
   },
   "target_resolves": {
     "base": {
@@ -67,7 +67,7 @@
           "std"
         ]
       },
-      "crossplane-forge-0.1.3": {
+      "crossplane-forge-0.1.4": {
         "runtime_dependencies": [
           {
             "name": "go_synthesizer",
@@ -2275,7 +2275,7 @@
     "cpufeatures-0.3.1": {
       "edition": "2024"
     },
-    "crossplane-forge-0.1.3": {
+    "crossplane-forge-0.1.4": {
       "edition": "2024",
       "lib_target": {
         "name": "crossplane_forge",
