@@ -138,9 +138,9 @@ checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
 
 [[package]]
 name = "iac-forge"
-version = "0.2.0"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "56e2fea00ad2c1b6a507e53ec32b453fcc48b0e42a1cfb4afe7f1ac7233dca0f"
+checksum = "0a374337acf6cb47784e720e54b6c7a693d9a17200c2ad46edfa22241322ce7d"
 dependencies = [
  "blake3",
  "meimei",
@@ -202,9 +202,9 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "openapi-forge"
-version = "0.1.9"
+version = "0.1.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8012994858a5b3bc8f1e00713defc391a86b075916013302e62dbd7d60dd8d85"
+checksum = "9dd14e17025883662667d434071668b802222f8da4baae1d68cabc8efafc8a61"
 dependencies = [
  "indexmap",
  "pleme-io-takumi",

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "73e10b995d93f69dd19ea55887b6102c89a6580f1e68ef2992b7ba9bb08ddde3",
+  "cargo_lock_sha256": "4c3debc39213e632d371cb40c24520f82260ca0aebdbdf2a9281bb853e046081",
   "manifest_sha256": {
-    "Cargo.toml": "4e23f42f8ca81016ee718d693cf081f009514a8ad2f3d29524e322d714421896"
+    "Cargo.toml": "89beb5212a842862aaabb521c2415c554b7c9eb8c15185aea77b85c069b6b6cd"
   },
   "target_resolves": {
     "base": {
@@ -81,7 +81,7 @@
           },
           {
             "name": "iac_forge",
-            "package_key": "iac-forge-0.2.0",
+            "package_key": "iac-forge-0.2.1",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -324,7 +324,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "iac-forge-0.2.0": {
+      "iac-forge-0.2.1": {
         "runtime_dependencies": [
           {
             "name": "blake3",
@@ -348,7 +348,7 @@
           },
           {
             "name": "openapi_forge",
-            "package_key": "openapi-forge-0.1.9",
+            "package_key": "openapi-forge-0.1.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -488,7 +488,7 @@
           "std"
         ]
       },
-      "openapi-forge-0.1.9": {
+      "openapi-forge-0.1.10": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -2307,7 +2307,7 @@
     "hashbrown-0.17.2": {
       "edition": "2024"
     },
-    "iac-forge-0.2.0": {
+    "iac-forge-0.2.1": {
       "edition": "2024"
     },
     "indexmap-2.14.2": {
@@ -2332,7 +2332,7 @@
     "once_cell-1.21.4": {
       "edition": "2021"
     },
-    "openapi-forge-0.1.9": {
+    "openapi-forge-0.1.10": {
       "edition": "2024"
     },
     "pleme-io-takumi-0.1.6": {
