@@ -131,11 +131,19 @@ fn annotated_description(base: &str, immutable: bool, sensitive: bool) -> Option
     if desc.is_empty() { None } else { Some(desc) }
 }
 
+pub(crate) fn attr_description(attr: &IacAttribute) -> String {
+    match attr.deprecation_message() {
+        Some(message) if attr.description.is_empty() => message,
+        Some(message) => format!("{message}. {}", attr.description),
+        None => attr.description.clone(),
+    }
+}
+
 /// Convert a single attribute to its `OpenAPI` schema, applying description
 /// annotations (immutable/sensitive) for `forProvider` context.
 fn attr_to_for_provider_schema(attr: &IacAttribute) -> Value {
     let mut schema = iac_type_to_schema(&attr.iac_type);
-    if let Some(desc) = annotated_description(&attr.description, attr.immutable, attr.sensitive) {
+    if let Some(desc) = annotated_description(&attr_description(attr), attr.immutable, attr.sensitive) {
         schema["description"] = Value::String(desc);
     }
     schema
@@ -166,6 +174,7 @@ fn build_for_provider(attributes: &[IacAttribute]) -> (Map<String, Value>, Vec<V
 fn build_at_provider(attributes: &[IacAttribute]) -> Map<String, Value> {
     attributes
         .iter()
+        .filter(|attr| attr.is_sent())
         .map(|attr| {
             let mut schema = iac_type_to_schema(&attr.iac_type);
             if !attr.description.is_empty() {

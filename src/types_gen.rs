@@ -192,7 +192,7 @@ fn build_observation_struct(resource: &IacResource, kind: &str) -> GoTypeDecl {
     let fields = resource
         .attributes
         .iter()
-        .filter(|a| a.computed)
+        .filter(|a| a.computed && a.is_sent())
         .map(attr_to_field)
         .collect();
     GoTypeDecl {
@@ -429,10 +429,11 @@ fn attr_to_field(attr: &IacAttribute) -> GoField {
         omitempty: !attr.required,
         inline: false,
     };
-    let doc = if attr.description.is_empty() {
+    let description = crate::crd::attr_description(attr);
+    let doc = if description.is_empty() {
         None
     } else {
-        Some(attr.description.replace('\n', " "))
+        Some(description.replace('\n', " "))
     };
     GoField {
         name: Some(go_field_name),

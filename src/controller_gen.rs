@@ -967,7 +967,7 @@ fn build_request_body(
         && (body_sigs.is_some() || shape.push_for_provider_fields);
     if want_walk {
         for attr in &resource.attributes {
-            if attr.computed {
+            if attr.computed || !attr.is_sent() {
                 continue;
             }
             if attr.canonical_name == "token" {
